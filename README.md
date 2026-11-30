@@ -4,6 +4,9 @@
 A low-latency semantic document retrieval and Retrieval-Augmented Generation (RAG) pipeline built with **LangChain**, **HuggingFace Embeddings (`BAAI/bge-small-en-v1.5`)**, and **ChromaDB**. Designed to index multi-page technical PDFs and lecture slides, strip structural boilerplate noise, and retrieve grounded, page-cited passages in **~13 ms** per query while rejecting out-of-scope queries via cosine similarity thresholding.
 
 ---
+# Example
+### Query: "What is clustering"
+<img width="2302" height="603" alt="image" src="https://github.com/user-attachments/assets/2e8e8537-ac3b-42d5-a055-13944845889a" />
 
 ## Key Features
 
